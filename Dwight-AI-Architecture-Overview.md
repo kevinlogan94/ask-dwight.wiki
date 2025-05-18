@@ -2,7 +2,7 @@
 
 # Purpose
 
-Dwight is designed to operate as a **focused, expert-driven sales assistant** — not a general-purpose chatbot.
+Dwight is designed to operate as a **focused, expert-driven sales assistant**
 
 This document outlines the **core architectural design** that defines Dwight’s behavior, boundaries, and user interaction model.
 
