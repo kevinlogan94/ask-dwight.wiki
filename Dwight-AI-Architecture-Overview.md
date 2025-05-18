@@ -1,6 +1,6 @@
 ---
 
-## Purpose
+# Purpose
 
 Dwight is designed to operate as a **focused, expert-driven sales assistant** — not a general-purpose chatbot.
 
