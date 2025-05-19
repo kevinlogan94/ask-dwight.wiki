@@ -23,7 +23,7 @@ These prompts will be given the lowest estimate.
 
 ## Categories
 
-> The latest Dwight-Powered time category estimations can be found [here](https://github.com/kevinlogan94/ask-dwight/blob/c87d7cb3ad9f6a4cfbb498f6d0619489cd2a7dc9/utils/gamification.ts)
+> The latest Dwight-Powered time category estimations can be found [here](https://github.com/kevinlogan94/ask-dwight/blob/feature/time-saved/utils/gamification/salesActivityCategories.ts)
 
 **1. Cold Email**
 - Writing a first-time email to someone you’ve never contacted before, usually to introduce a product or service.
