@@ -24,23 +24,25 @@ These prompts will be given the lowest estimate.
 > The latest Dwight-Powered time category estimations can be found [here](https://github.com/kevinlogan94/ask-dwight/blob/feature/time-saved/utils/gamification/salesActivityCategories.ts)
 
 
-1. **Prospecting**
+**1. Prospecting**
+
 - Finding leads, qualifying buyers, or identifying target accounts.
 
-2. **Outreach Writing** 
-– Writing cold emails, LinkedIn messages, or follow-ups to prospects.
+**2. Outreach Writing** 
 
-3. **Campaign Planning** 
-– Building multi-step sequences or planning outreach cadences.
+- Writing cold emails, LinkedIn messages, or follow-ups to prospects.
 
-4. *Pitch & Messaging** 
-– Crafting value props, persona-specific messaging, or responses to objections.
+**3. Campaign Planning** 
+- Building multi-step sequences or planning outreach cadences.
 
-5. **Research & Positioning** 
-– Creating competitor comparisons, battlecards, or strategic talking points.
+**4. Pitch & Messaging** 
+- Crafting value props, persona-specific messaging, or responses to objections.
 
-6. **Deal Support & CRM** 
-– Summarizing meetings, writing CRM notes, or prepping internal updates.
+**5. Research & Positioning** 
+- Creating competitor comparisons, battlecards, or strategic talking points.
 
-7. **Sales Strategy & Coaching** 
-– Getting advice, frameworks, or mindset support for sales situations.
+**6. Deal Support & CRM** 
+- Summarizing meetings, writing CRM notes, or prepping internal updates.
+
+**7. Sales Strategy & Coaching** 
+- Getting advice, frameworks, or mindset support for sales situations.
