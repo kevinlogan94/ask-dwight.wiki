@@ -6,13 +6,11 @@ The time is estimated by running a Regex pattern match on each prompt and insert
 
 ## Multiple Category Match
 
-Multi-Category Match Cap: 30 minutes
-
-When we match multiple categories for one prompt, this tells us that the user is sending a strong request to Dwight. Dwight could respond to this by answering one at a time or not. Due to this, we will sum up the total amount of time saved across the categories, but cap it to keep the time realistic. 
+When we match multiple categories for one prompt, this tells us that the user is sending a strong request to Dwight. Dwight could respond to this by answering one at a time or not. To handle this with predictability, we will pick the category that has the highest amount of time saved and use that as our core category. 
  
 ## No Category Match
 
-No-Category Match: 2 minutes
+No-Category Match: 3 minutes
 
 When we don't match any category, this usually means that the user is
 - Making an unrelated remark or question.
@@ -25,35 +23,24 @@ These prompts will be given the lowest estimate.
 
 > The latest Dwight-Powered time category estimations can be found [here](https://github.com/kevinlogan94/ask-dwight/blob/feature/time-saved/utils/gamification/salesActivityCategories.ts)
 
-**1. Cold Email**
-- Writing a first-time email to someone you’ve never contacted before, usually to introduce a product or service.
 
-**2. Follow-Up Email**
-- Writing a second or third email to someone you already messaged, nudging them to respond or re-engage.
+1. **Prospecting**
+- Finding leads, qualifying buyers, or identifying target accounts.
 
-**3. Email Sequence**
-- Creating a series of emails that are sent over time as part of a campaign, each with a different message or angle.
+2. **Outreach Writing** 
+– Writing cold emails, LinkedIn messages, or follow-ups to prospects.
 
-**4. Message**
-- Writing short, direct messages for platforms like LinkedIn, Slack, or text messaging—less formal than email, but still strategic.
+3. **Campaign Planning** 
+– Building multi-step sequences or planning outreach cadences.
 
-**5. Lead Generation**
-- Finding and listing potential customers based on specific criteria like industry, job title, or company size.
+4. *Pitch & Messaging** 
+– Crafting value props, persona-specific messaging, or responses to objections.
 
-**6. Persona-Based Pitching**
-- Crafting messages tailored to a specific type of person (like a CFO or Marketing Director), based on their role and needs.
+5. **Research & Positioning** 
+– Creating competitor comparisons, battlecards, or strategic talking points.
 
-**7. Lead Scoring**
-- Setting up rules to rate how good a potential customer is, so salespeople know who to focus on first.
+6. **Deal Support & CRM** 
+– Summarizing meetings, writing CRM notes, or prepping internal updates.
 
-**8. Call Script**
-- Writing out what to say during a sales call, including an introduction, key points, and common responses.
-
-**9. Objection Handling**
-- Preparing smart replies to common pushbacks like “We don’t have budget” or “We’re not interested.”
-
-**10. Competitor Comparison**
-- Explaining how your product or service compares to others, and why it’s better, in a way that’s easy to use in sales conversations.
-
-**11. CRM Summary**
-- Summarizing a customer conversation or deal status in a way that can be saved in a CRM system for later use.
+7. **Sales Strategy & Coaching** 
+– Getting advice, frameworks, or mindset support for sales situations.
