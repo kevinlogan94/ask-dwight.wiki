@@ -21,7 +21,7 @@ These prompts will be given the lowest estimate.
 
 ## Categories
 
-> The latest Dwight-Powered time category estimations can be found [here](https://github.com/kevinlogan94/ask-dwight/blob/feature/time-saved/utils/gamification/salesActivityCategories.ts)
+> The latest Dwight-Powered time category estimations can be found [here](https://github.com/kevinlogan94/ask-dwight/blob/main/components/chat/DojoMeter.vue)
 
 
 **1. Prospecting**
